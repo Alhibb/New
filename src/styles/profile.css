@@ -1,0 +1,230 @@
+/* Profile Page Styles */
+
+.profile-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-top: 24px;
+    padding-bottom: 64px;
+}
+
+.profile-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 32px;
+    margin-bottom: 32px;
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 120px;
+    background: linear-gradient(135deg, var(--orange-glow), transparent);
+    z-index: 0;
+}
+
+.profile-header {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 32px;
+}
+
+.profile-identity {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--orange);
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 800;
+    font-family: 'Syne', sans-serif;
+    border: 4px solid var(--bg-card);
+    box-shadow: 0 8px 24px var(--orange-glow);
+}
+
+.profile-info h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: 28px;
+    margin: 0 0 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile-address {
+    font-size: 14px;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.profile-address button {
+    color: var(--orange);
+    transition: color 0.2s;
+}
+
+.profile-address button:hover {
+    color: var(--orange-hover);
+}
+
+.profile-member-since {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.profile-balances {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.balance-box {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    text-align: center;
+}
+
+.balance-box-title {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+}
+
+.balance-box-amount {
+    font-family: 'Space Mono', monospace;
+    font-size: 32px;
+    color: var(--orange);
+}
+
+.activity-header {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-transform: uppercase;
+}
+
+.activity-list {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.activity-row {
+    display: flex;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--divider);
+    transition: background 0.2s;
+}
+
+.activity-row:hover {
+    background: var(--bg-card-hover);
+}
+
+.activity-row:last-child {
+    border-bottom: none;
+}
+
+.activity-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    margin-right: 16px;
+}
+
+.activity-icon.received {
+    background: var(--green-dim);
+    color: var(--green);
+}
+
+.activity-icon.sent {
+    background: var(--red-dim);
+    color: var(--red);
+}
+
+.activity-icon.launched {
+    background: var(--blue-dim);
+    color: var(--blue);
+}
+
+.activity-icon.purchased {
+    background: var(--orange-bg);
+    color: var(--orange);
+}
+
+.activity-details {
+    flex: 1;
+}
+
+.activity-title {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.activity-agent {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.activity-amount {
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    text-align: right;
+}
+
+.activity-amount.positive {
+    color: var(--green);
+}
+
+.activity-amount.negative {
+    color: var(--text-primary);
+}
+
+.activity-amount.neutral {
+    color: var(--text-muted);
+}
+
+.activity-time {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-align: right;
+    margin-top: 4px;
+}
