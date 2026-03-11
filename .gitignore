@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+.gemini
+.agents
+brain
+tmp
+node_modules
